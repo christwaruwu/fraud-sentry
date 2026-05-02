@@ -1,0 +1,27 @@
+# Virtual environment
+fraud_env/
+
+# Data files (terlalu besar untuk GitHub)
+data/raw/
+data/processed/
+
+# Model files
+data/models/*.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Mac files
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Spark checkpoint
+/tmp/fraud_checkpoint/
